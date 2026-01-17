@@ -29,7 +29,7 @@ def average_points():
     tasks_counted = count_tasks()
 
     total_points = sum(Feladat.get_points() for task in tasks )
-    average = total_points // tasks_counted
-    print(f"A kérdések átlagpontszáma:{average}")
+    average = total_points / tasks_counted
+    print(f"A kérdések átlagpontszáma:{average:.1f}")
 
 average_points()
